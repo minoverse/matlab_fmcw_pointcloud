@@ -5,6 +5,7 @@
 FMCW Radar DSP 파이프라인 구현 및 검출 중심의 희소 처리(Sparse Processing) 최적화.
 
 **핵심 목표:** 표적 검출 성능을 고려한 선택적 Doppler FFT·CFAR 연산량 절감 및 메모리·데이터 접근 비용 분석.
+**현재 프로젝트** · [2 TX × 4 RX FMCW MIMO 레이더 아키텍처 — TDMA, DDMA, TDMA+SCF 포인트 클라우드 비교](docs/mimo-architecture.md)
 
 ### 주요 결과 요약
 
