@@ -1,5 +1,6 @@
-FMCW MIMO RADAR | SYSTEM ARCHITECTURE (TDMA / DDMA / TDMA+SCF)
+# FMCW MIMO RADAR | SYSTEM ARCHITECTURE (TDMA / DDMA / DDMA+SCF)
 
+```text
                     +---------------------------------------------+
                     |                SYNTHETIC ADC                |
                     |       Scene, waveform, TX/RX geometry       |
@@ -22,13 +23,13 @@ FMCW MIMO RADAR | SYSTEM ARCHITECTURE (TDMA / DDMA / TDMA+SCF)
              |                             |                             |
              v                             v                             v
 +-------------------------+   +-------------------------+   +-------------------------+
-| TDMA                    |   | DDMA                    |   | TDMA+SCF                |
+| TDMA                    |   | DDMA                    |   | DDMA+SCF                |
 |                         |   |                         |   |                         |
-| Split TX time slots     |   | Doppler FFT             |   | Split TX time slots     |
-| Doppler FFT per TX      |   | Separate coded bands    |   | Align step phase        |
-|                         |   | Align Doppler bins      |   | Remove v-induced phase  |
-|                         |   |                         |   | Synthetic range FFT     |
-|                         |   |                         |   | Doppler FFT per TX      |
+| Split TX time slots     |   | Doppler FFT             |   | Step-aware Doppler FFT  |
+| Doppler FFT per TX      |   | Separate coded bands    |   | Separate coded bands    |
+|                         |   | Align Doppler bins      |   | Align Doppler bins      |
+|                         |   |                         |   | Align step/motion phase |
+|                         |   |                         |   | Synthesize fine range   |
 +-------------------------+   +-------------------------+   +-------------------------+
              |                             |                             |
              +-----------------------------+-----------------------------+
@@ -69,5 +70,6 @@ FMCW MIMO RADAR | SYSTEM ARCHITECTURE (TDMA / DDMA / TDMA+SCF)
                     +---------------------------------------------+
                     |             SYNTHETIC VALIDATION            |
                     |        Match points to known targets        |
-                    |       Compare TDMA, DDMA and TDMA+SCF       |
+                    |       Compare TDMA, DDMA and DDMA+SCF       |
                     +---------------------------------------------+
+```
