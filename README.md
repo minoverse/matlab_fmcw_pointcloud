@@ -7,6 +7,23 @@ FMCW Radar DSP 파이프라인 구현 및 검출 중심의 희소 처리(Sparse 
 **핵심 목표:** 표적 검출 성능을 고려한 선택적 Doppler FFT·CFAR 연산량 절감 및 메모리·데이터 접근 비용 분석.
 **현재 프로젝트** · [2 TX × 4 RX FMCW MIMO 레이더 아키텍처 — TDMA, DDMA, TDMA+SCF 포인트 클라우드 비교](docs/mimo-architecture.md)
 
+## 현재 프로젝트
+
+### [FMCW MIMO Radar Signal Processing](src/mimo/README.md)
+
+2 TX × 4 RX 기반 TDMA, DDMA, DDMA+SCF 포인트 클라우드 비교.
+
+- Synthetic ADC → Range-Doppler → CFAR → AoA → 3D Point Cloud
+- 51개 실험 조건, 10,752회 Pipeline 실행
+- 검출 성능, 표적 분리 성능 및 송신 에너지 Trade-off 분석
+
+[Project README](src/mimo/README.md) ·
+[System Architecture](docs/mimo-architecture.md) ·
+[Experimental Results](output/mimo/phase5/final/)
+
+---
+
+
 ### 주요 결과 요약
 
 **조건:** MATLAB 기반 2표적 시뮬레이션(정적 클러터 미포함), SNR 20 dB, 약한 표적 진폭 0.005, ROI 임계값 3 dB.
